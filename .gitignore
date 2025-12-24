@@ -1,0 +1,22 @@
+# Ignore Python cache and environment
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# Ignore local config with tickers
+config.yaml
+
+# Local data storage
+data/
+
+# Output
+output/
+
+# IDE/OS
+.vscode/
+.DS_Store
+Thumbs.db
